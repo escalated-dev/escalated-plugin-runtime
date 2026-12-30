@@ -115,11 +115,7 @@ export default definePlugin({
 
 ## Quick start
 
-```bash
-npm install @escalated-dev/plugin-runtime
-```
-
-Install it next to the plugins you want to use. Your backend's bridge spawns it, so you don't run it yourself. See [installation and usage](docs/installation.md).
+The runtime is not on npm yet: [build it from its release](docs/installation.md) and install it next to the plugins you want to use. Your backend's bridge spawns it, so you don't run it yourself.
 
 ## Learn more
 
